@@ -1,70 +1,59 @@
-@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;700&display=swap');
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
-  font-family: 'Sarabun', sans-serif;
-  background-color: #f9fafb; /* สีพื้นหลังจอ */
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
 }
 
-.container {
-  max-width: 800px;
-  margin: auto;
-  padding: 20px;
-}
-
-/* --- ส่วนที่เพิ่มใหม่สำหรับทำกรอบ (Frame) --- */
-.content-card {
-  background-color: white;
-  border: 1px solid #e5e7eb; /* เส้นขอบสีเทาจางๆ */
-  border-radius: 12px;       /* มุมโค้งมน */
-  padding: 24px;             /* ระยะห่างภายใน */
-  margin-top: 20px;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); /* เงา */
-}
-
-.card-header {
+.app {
   display: flex;
-  justify-content: space-between; /* ดันข้อความกับปุ่มให้ห่างกันสุดขอบ */
+  justify-content: center;
   align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
   margin-bottom: 20px;
 }
 
-.card-header h3 {
-  margin: 0;
-  font-size: 1.25rem;
+h2 {
+  margin-top: 20px;
 }
 
-/* ปุ่มซ่อน/แสดง (ขนาดเล็กกว่าปุ่มเปลี่ยนธีมหน่อย) */
-.btn-toggle-show {
-    background-color: #0022cc; /* สีน้ำเงิน */
-    color: white;
-    border: none;
-    padding: 6px 12px;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 14px;
-}
-/* ------------------------------------------- */
-
-.App.light {
-  background: #f9fafb;
-  color: #333;
-  min-height: 100vh;
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
 }
 
-.App.dark {
-  background: #121212;
+button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px;
+  background: #667eea;
+  border: none;
   color: white;
-  min-height: 100vh;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-/* Dark mode สำหรับกรอบ */
-.App.dark .content-card {
-    background-color: #1e1e1e;
-    border-color: #333;
+button:hover {
+  background: #5a67d8;
+}
+
+hr {
+  margin: 25px 0;
+  border: none;
+  border-top: 1px solid #eee;
 }
